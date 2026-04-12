@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <title>WebStudio</title>
   <link rel="stylesheet" href="/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -34,47 +37,19 @@
 </section>
 
 <!-- МОДEЛКА -->
-<div class="backdrop" id="backdrop">
-  <div class="modal">
-    <button class="close" id="closeModal">✖</button>
 
-    <h2>Залиште свої дані</h2>
-    <div class="icon-model-div"></div>
-          <svg class="icon-model">
-<use href="./Model-icon.svg#icon-person-black-18dp-1"></use>
-</svg>
-    <input type="text" placeholder="Ім'я">
-     <div class="icon-model-div">
-           <svg class="icon-model">
-<use href="./Model-icon.svg#icon-phone-black-18dp-1"></use>
-</svg>
-</div>
-    <input type="tel" placeholder="Телефон">
-     <div class="icon-model-div">
-           <svg class="icon-model">
-<use href="./Model-icon.svg#icon-email-black-18dp-1"></use>
-</svg>
-</div>
-    <input type="email" placeholder="Пошта">
-    <textarea placeholder="Коментар"></textarea>
-    <input type="checkbox">
-    <p>Погоджуюся з розсилкою та приймаю  <a class="icon-a">Умови договору</a></p>
-  
-
-    <button class="send-btn">Відправити</button>
-  </div>
-</div>
 
 <!-- FEATURES -->
-<section class="features container">
+<section>
+  <div class="container features-container">
   <div class="feature">
     <div class="features-div">
      <svg class="icon-features">
 <use href="./symbol-defs.svg#icon-astronaut"></use>
 </svg>
 </div>
-    <h3>УВАГА ДО ДЕТАЛЕЙ</h3>
-    <p>Ми працюємо уважно і якісно</p>
+    <h3 class="features-h3">УВАГА ДО ДЕТАЛЕЙ</h3>
+    <p class="features-p">Ідейні міркування, і навіть початок повсякденної роботи з формування позиції.</p>
   </div>
   <div class="feature">
     <div class="features-div">
@@ -82,8 +57,8 @@
 <use href="./symbol-defs.svg#icon-clock"></use>
 </svg>
 </div>
-    <h3>ПУНКТУАЛЬНІСТЬ</h3>
-    <p>Завжди вчасно виконуємо роботу</p>
+    <h3 class="features-h3">ПУНКТУАЛЬНІСТЬ</h3>
+    <p class="features-p">Завдання організації, особливо рамки і місце навчання кадрів тягне у себе.</p>
   </div>
   <div class="feature">
     <div class="features-div">
@@ -91,8 +66,8 @@
 <use href="./symbol-defs.svg#icon-diagram"></use>
 </svg>
 </div>
-    <h3>ПЛАНУВАННЯ</h3>
-    <p>Продуманий процес розробки</p>
+    <h3 class="features-h3">ПЛАНУВАННЯ</h3>
+    <p class="features-p">Так само консультація з широким активом значною мірою зумовлює.</p>
   </div>
   <div class="feature">
     <div class="features-div">
@@ -100,18 +75,18 @@
 <use href="./symbol-defs.svg#icon-Group"></use>
 </svg>
 </div>
-    <h3>СУЧАСНІ ТЕХНОЛОГІЇ</h3>
-    <p>Використовуємо нові рішення</p>
+    <h3 class="features-h3">СУЧАСНІ ТЕХНОЛОГІЇ</h3>
+    <p class="features-p">Значимість цих проблем настільки очевидна, що реалізація планових завдань.</p>
   </div>
 </section>
-
+</div>
 <!-- SERVICES -->
 <section class="work">
   <h2 class="work-titel">Чим ми займаємося</h2>
   <div class="work-list">
     <div class="work-item">
       <img src="/img/img (4).png" alt="#" class="work-item-img">
-      <div class="work-text-div">>
+      <div class="work-text-div">
         <p class="work-text">Десктопні додатки</p>
       </div>
     </div>
@@ -132,14 +107,13 @@
 <!-- TEAM -->
 <section class="team">
   <div class="container">
-    <h2>Наша команда</h2>
+    <h2 class="team-h2">Наша команда</h2>
     <div class="team-grid">
       <div class="card">
   <img src="/img/img.jpg" alt="#" class="team-img" >
-        <h4>Ігор Дем’яненко</h4>
-        <p>Product Designer</p>
+        <h4 class="team-h4">Ігор Дем’яненко</h4>
+        <p class="team-p">Product Designer</p>
         <div class="team-divicon-first">
-           <div></div>
       <svg class="icon-instagram">
 <use href="./social-links.svg#icon-instagram"></use>
 </svg>
@@ -156,8 +130,8 @@
       </div>
       <div class="card">
                 <img src="/img/img (1).jpg" alt="#" class="team-img">
-        <h4>Ольга Рєпіна</h4>
-        <p>Frontend Developer</p>
+        <h4 class="team-h4">Ольга Рєпіна</h4>
+        <p class="team-p">Frontend Developer</p>
          <div class="team-divicon-first">
             <svg class="icon-instagram">
 <use href="/social-links.svg#icon-instagram"></use>
@@ -175,22 +149,19 @@
       </div>
       <div class="card">
                 <img src="/img/img (2).jpg" alt="#" class="team-img">
-        <h4>Микола Тарасов</h4>
-        <p>Marketing</p>
+        <h4 class="team-h4">Микола Тарасов</h4>
+        <p class="team-p">Marketing</p>
          <div class="team-divicon-first">
           <div></div>
             <svg class="icon-instagram">
 <use href="/social-links.svg#icon-instagram"></use>
 </svg>
- <div></div>
       <svg class="icon-twitter">
 <use href="/social-links.svg#icon-twitter"></use>
 </svg>
- <div></div>
              <svg class="icon-facebook">
 <use href="/social-links.svg#icon-facebook"></use>
 </svg>
- <div></div>
         <svg class="icon-linkedin">
 <use href="/social-links.svg#icon-linkedin"></use>
 </svg>>
@@ -198,8 +169,8 @@
       </div>
       <div class="card">
         <img src="/img/img (3).jpg" alt="#" class="team-img">
-        <h4>Михайло Єрмаков</h4>
-        <p>UI Designer</p>
+        <h4 class="team-h4">Михайло Єрмаков</h4>
+        <p class="team-p">UI Designer</p>
          <div class="team-divicon-first">
           <div>
      <svg class="icon-instagram">
@@ -207,20 +178,15 @@
 </svg>
 </div>
 <div>
-   <div></div>
       <svg class="icon-twitter">
 <use href="/social-links.svg#icon-twitter"></use>
 </svg>
-</div>
- <div></div>
              <svg class="icon-facebook">
 <use href="/social-links.svg#icon-facebook"></use>
 </svg>
- <div></div>
         <svg class="icon-linkedin">
 <use href="/social-links.svg#icon-linkedin"></use>
 </svg>
-</div>
       </div>
     </div>
   </div>
